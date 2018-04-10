@@ -152,7 +152,7 @@ sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 sudo yum install yum-plugin-replace
 sudo yum install php56w php56w-opcache php56w-mysqli php56w-mbstring php56w-fpm php56w-mcrypt
 ```
-** FOR PHP 7.1 **
+**FOR PHP 7.1**
 
 ```
 sudo yum install -y mod_php71w php71w-cli php71w-common php71w-gd php71w-mbstring php71w-mcrypt php71w-mysqlnd php71w-xml php71w-fpm
