@@ -154,7 +154,7 @@ sudo yum install php56w php56w-opcache php56w-mysqli php56w-mbstring php56w-fpm 
 ```
 **FOR PHP 5.4**
 ``` 
-sudo yum install php54 php54-php php54-php-gd php54-php-cli php54-php-mbstring php-mcrypt php-fpm php54-php-mysqlnd 
+sudo yum install php php54-php php54-php-gd php54-php-cli php54-php-mbstring php-mcrypt php-fpm php54-php-mysqlnd 
 
 ```
 
