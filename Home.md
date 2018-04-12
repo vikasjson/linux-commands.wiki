@@ -153,7 +153,10 @@ sudo yum install yum-plugin-replace
 sudo yum install php56w php56w-opcache php56w-mysqli php56w-mbstring php56w-fpm php56w-mcrypt
 ```
 **FOR PHP 5.4**
-``` SUDO yum install php54 php54-php php54-php-gd php54-php-cli php54-php-mbstring php-mcrypt php-fpm php54-php-mysqlnd ```
+``` 
+sudo yum install php54 php54-php php54-php-gd php54-php-cli php54-php-mbstring php-mcrypt php-fpm php54-php-mysqlnd 
+
+```
 
 **FOR PHP 7.1**
 
